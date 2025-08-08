@@ -1,0 +1,124 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: darkgoldenrod;
+}
+
+header{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+.logo{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar a{
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;  
+}
+
+.continer{
+    display: flex;
+}
+
+.left-block, .right-block{
+    flex: 1;
+    color: white;
+    background-color: darkcyan;
+}
+
+.card-container {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  max-width: 300px;
+  flex: 1 1 30%;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+#contact{
+  max-width: 380px;
+  margin: auto;
+  padding: 30px;
+  background-color: darkcyan;
+  color: white;
+  border: 6px solid black;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    padding: 8px;
+    text-align: center;
+}
+
+.btn{
+  background-color: chocolate;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover{
+  background-color: chocolate;
+}
+
+#foodItem{
+  display: none;
+  padding: 30px;
+  border-top: 2px solid ;
+}
+
+form{
+  max-width: 350px;
+  margin: auto;
+  padding: 30px;
+  background-color: darkcyan;
+  color: white;
+  border: 6px solid black;
+  border-radius: 20px;
+  font-size: x-large;
+}
+
+label{
+  display: block;
+  margin-top: 15px;
+}
+
+input{
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}

@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <title>Booking - Your Daily Plate</title>
+        <link rel="icon" href="logo.jpg.png">    
+        <link rel="stylesheet" href="Style.css">
+    </head>
+    <body>
+
+<!-- The Navgation Bar         -->        
+        <header>
+            <div class="logo" style="padding-top: 8px;">YOUR DAILY PLATE</div>
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="food.html" >Food Items</a>
+                <a href="index.html#contact">Contact</a>           
+                <button class="btn">Book a Table</button>            
+            </nav>
+        </header>
+        <center><h1>Book a Table</h1></center>
+
+<!-- Form Section  -->
+        <form id="bookingform">
+                <label for="name">Enter Your Name:</label>
+                <input type="text" id="name" name="name" required><br>
+                <label for="mobile">Mobile Number:</label>
+                <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" required placeholder="10-digit number"> <br>  
+                <label for="date">Date:</label>
+                <input type="date" id="date" required>
+                <label for="time">Booking Timing:</label>
+                <input type="time" id="time" name="time" required><br>
+                <button style="margin-top: 10px; width: 100%;" class="btn" type="submit">Book Now</button>
+        </form>
+
+<!-- Text to display using JS -->
+        <div class="message" id="messageBox" style="text-align: center; color: white;"></div>
+        <br>
+
+<!-- Copy right/ footer section -->        
+        <footer>
+            <p>&copy; <data value="2025">2025</data> YOUR DAILY PLATE. All Rights Reserved</p>
+        </footer>
+
+
+<!-- JavaScript Code for display text after "Book Now"         -->
+        <script>
+            document.getElementById("bookingform").addEventListener("submit", function(e){
+                e.preventDefault();
+                document.getElementById("messageBox").textContent = "Your Table is Booked!!!";
+                this.reset();
+            });
+        </script>
+
+    </body>
+</html>
